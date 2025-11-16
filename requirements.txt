@@ -1,0 +1,11 @@
+# Multi-Agent Cognitive System Requirements
+# Python 3.8+
+
+# Core dependencies (all built-in)
+# This MVP uses only Python standard library to remain minimal
+
+# Optional: For future enhancements
+# letta>=0.4.0          # Official Letta SDK (when integrating with Letta server)
+# anthropic>=0.18.0     # For LLM-powered planning (optional)
+# numpy>=1.21.0         # For vector operations in semantic memory
+# sentence-transformers # For embeddings (future enhancement)

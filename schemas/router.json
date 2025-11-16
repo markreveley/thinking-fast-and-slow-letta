@@ -1,0 +1,20 @@
+{
+  "semantic_memory": [
+    {
+      "pattern": "\\b(hello|hi|hey)\\b",
+      "response": "Hello! How can I help you?",
+      "confidence": 0.95
+    },
+    {
+      "pattern": "\\b(what is|define)\\b.*\\b(simple|basic)\\b",
+      "response": "simple_definition",
+      "confidence": 0.85
+    },
+    {
+      "pattern": "\\b(how to|explain)\\b",
+      "response": "escalate",
+      "confidence": 0.6
+    }
+  ],
+  "routing_threshold": 0.8
+}
