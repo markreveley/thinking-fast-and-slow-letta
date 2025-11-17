@@ -1,0 +1,43 @@
+{
+  "domain_knowledge": [
+    {
+      "domain": "web_scraping",
+      "tools": [
+        "requests",
+        "beautifulsoup",
+        "selenium"
+      ],
+      "best_practices": [
+        "Check robots.txt",
+        "Rate limiting",
+        "User-agent headers"
+      ]
+    },
+    {
+      "domain": "data_analysis",
+      "tools": [
+        "pandas",
+        "numpy",
+        "matplotlib"
+      ],
+      "best_practices": [
+        "Validate input data",
+        "Handle missing values",
+        "Normalize before comparison"
+      ]
+    },
+    {
+      "domain": "text_processing",
+      "tools": [
+        "re",
+        "nltk",
+        "spacy"
+      ],
+      "best_practices": [
+        "Lowercase normalization",
+        "Remove special characters",
+        "Tokenization"
+      ]
+    }
+  ]
+}

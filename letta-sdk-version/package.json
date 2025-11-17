@@ -1,0 +1,27 @@
+{
+  "name": "thinking-fast-slow-letta-sdk",
+  "version": "0.1.0",
+  "description": "Multi-agent cognitive system using Letta SDK with System 1 (fast) and System 2 (slow) thinking",
+  "main": "main.js",
+  "type": "module",
+  "scripts": {
+    "start": "node main.js",
+    "dev": "node --watch main.js",
+    "test": "node test.js"
+  },
+  "keywords": [
+    "letta",
+    "multi-agent",
+    "cognitive-architecture",
+    "ai",
+    "agents"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@letta-ai/letta-client": "^0.0.68665"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

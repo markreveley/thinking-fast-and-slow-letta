@@ -1,0 +1,19 @@
+{
+  "performance_log": [
+    {
+      "session_id": "session_1763357912832",
+      "timestamp": "2025-11-17T05:38:32.833Z",
+      "path_taken": "router_direct",
+      "quality": 0.95,
+      "success": true
+    },
+    {
+      "session_id": "session_1763357928420",
+      "timestamp": "2025-11-17T05:38:48.422Z",
+      "path_taken": "planner_specialist",
+      "quality": 0.93,
+      "success": true
+    }
+  ],
+  "mutation_history": []
+}

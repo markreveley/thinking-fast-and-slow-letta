@@ -1,0 +1,39 @@
+{
+  "plans": [
+    {
+      "plan_id": "plan_0_1763357928421",
+      "input": "How do I build a recommendation system?",
+      "steps": [
+        "Define requirements and constraints",
+        "Design solution architecture",
+        "Implement core functionality",
+        "Test and validate"
+      ],
+      "strategy": "validate_then_commit",
+      "timestamp": "2025-11-17T05:38:48.420Z",
+      "context": {
+        "router_confidence": 0
+      },
+      "success": true,
+      "quality_score": 0.93,
+      "stored_at": "2025-11-17T05:38:48.422Z"
+    }
+  ],
+  "strategies": [
+    {
+      "name": "decompose_and_solve",
+      "description": "Break complex problems into smaller steps",
+      "priority": 1
+    },
+    {
+      "name": "search_then_execute",
+      "description": "Gather information before taking action",
+      "priority": 2
+    },
+    {
+      "name": "validate_then_commit",
+      "description": "Verify results before finalizing",
+      "priority": 3
+    }
+  ]
+}

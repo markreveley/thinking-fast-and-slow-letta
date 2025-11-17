@@ -6,6 +6,28 @@ This is a **minimal viable product (MVP)** that demonstrates the core principles
 
 ---
 
+## 📦 Two Implementations Available
+
+This repository contains **two complete implementations** of the same architecture:
+
+### 1. **Python Version** (Letta-Inspired - Pure Python)
+- **Location**: Root directory
+- **Language**: Python 3.8+
+- **Dependencies**: None (pure stdlib)
+- **Best for**: Understanding the concepts, educational purposes, Python developers
+- **README**: [README.md](README.md) (this file)
+
+### 2. **Letta SDK Version** (Node.js/TypeScript)
+- **Location**: [`letta-sdk-version/`](letta-sdk-version/)
+- **Language**: JavaScript (Node.js 18+)
+- **Dependencies**: `@letta-ai/letta-client`
+- **Best for**: Production use, Letta SDK integration, JavaScript/TypeScript developers
+- **README**: [letta-sdk-version/README.md](letta-sdk-version/README.md)
+
+**Choose based on your preferred stack and use case. Both implement the same cognitive architecture.**
+
+---
+
 ## 🎯 Overview
 
 This system implements a multi-agent cognitive pipeline inspired by:
